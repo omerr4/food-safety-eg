@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "أثر الضوء والحرارة على زيوت الطهي",
+    "category": "الزيوت والدهون",
+    "target": "تسوق ومطبخ",
+    "readTime": "2 دقيقة",
+    "summary": "ليه العبوات الشفافة في الشمس بتسرّع أكسدة الزيت والزنخة، وإزاي تحفظ الزيت في البيت صح.",
+    "infographic": "https://placehold.co/600x400/0f766e/ffffff?text=Infographic:+Oils+%26+Light",
+    "type": "إنفوجرافيك"
+  },
+  {
+    "id": 2,
+    "title": "كلوستريديوم البوتولينوم: الفسيخ والمعلبات المنتفخة",
+    "category": "الميكروبيولوجيا والحفظ",
+    "target": "الأسرة",
+    "readTime": "3 دقائق",
+    "summary": "علامات الخطر اللي تخليك ترفض أي علبة معلبات فورًا بدون تردد، وليه التمليح العشوائي خطر.",
+    "infographic": "https://placehold.co/600x400/b45309/ffffff?text=Infographic:+Clostridium",
+    "type": "ورقة علمية"
+  },
+  {
+    "id": 3,
+    "title": "لانش بوكس اقتصادي ومتوازن لطفل المدرسة",
+    "category": "تغذية الأم والطفل",
+    "target": "أطفال",
+    "readTime": "2 دقيقة",
+    "summary": "تركيبات مصرية بسيطة (بروتين + ألياف + طاقة مستقرة) بعيدًا عن السعرات الفارغة.",
+    "infographic": "https://placehold.co/600x400/0369a1/ffffff?text=Infographic:+Lunchbox",
+    "type": "فيديو"
+  }
+]

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>العلم في مطبخك | مبادرة سلامة الغذاء والتغذية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Cairo', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="text-xl font-extrabold text-teal-700">العلم في مطبخك</a>
+      <nav class="hidden md:flex gap-6 text-sm font-semibold text-slate-600">
+        <a href="#library" class="hover:text-teal-700">مكتبة الوعي</a>
+        <a href="#calculator" class="hover:text-teal-700">حاسبة البطاقة</a>
+        <a href="#data" class="hover:text-teal-700">مرصد البيانات</a>
+        <a href="#join" class="hover:text-teal-700">انضم إلينا</a>
+      </nav>
+      <a href="#calculator" class="bg-teal-700 text-white text-xs md:text-sm font-bold px-4 py-2 rounded-lg hover:bg-teal-800 transition">
+        افحص منتجك
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-b from-teal-700 to-teal-800 text-white py-14 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="inline-block bg-teal-600/60 text-teal-100 text-xs font-bold px-3 py-1 rounded-full mb-4">
+        مبادرة توعوية علمية • الإسكندرية
+      </span>
+      <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
+        العلم في مطبخك — دليلك العملي لسلامة الغذاء وتغذية أسرتك
+      </h1>
+      <p class="text-teal-100 text-base md:text-lg mb-8 max-w-2xl mx-auto">
+        معلومات مبسّطة ومراجَعة علميًا حول تغذية الأم والطفل، الزيوت، الحفظ الآمن، وقراءة البطاقة الغذائية بعيدًا عن التهويل أو الإشاعات.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="#library" class="bg-white text-teal-800 font-bold px-6 py-3 rounded-xl shadow hover:bg-slate-100 transition">
+          تصفح الـ 50 موضوع
+        </a>
+        <a href="#data" class="bg-amber-500 text-white font-bold px-6 py-3 rounded-xl shadow hover:bg-amber-600 transition">
+          شارك في استبيان الأسبوع
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Bar -->
+  <section class="max-w-5xl mx-auto px-4 -mt-6">
+    <div class="bg-white rounded-2xl shadow-md p-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+      <div>
+        <div class="text-2xl font-extrabold text-teal-700">50</div>
+        <div class="text-xs text-slate-500 font-semibold">موضوع علمي مستهدف</div>
+      </div>
+      <div>
+        <div class="text-2xl font-extrabold text-teal-700">+120</div>
+        <div class="text-xs text-slate-500 font-semibold">مشارك في الاستبيانات</div>
+      </div>
+      <div>
+        <div class="text-2xl font-extrabold text-teal-700">4</div>
+        <div class="text-xs text-slate-500 font-semibold">نزلات ميدانية</div>
+      </div>
+      <div>
+        <div class="text-2xl font-extrabold text-teal-700">12</div>
+        <div class="text-xs text-slate-500 font-semibold">متطوع فود ساينس</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library Section -->
+  <section id="library" class="max-w-6xl mx-auto px-4 py-14">
+    <div class="text-center mb-8">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-slate-800 mb-2">مكتبة الوعي</h2>
+      <p class="text-slate-500 text-sm">ابحث أو صفّي المواضيع حسب الفئة</p>
+    </div>
+
+    <!-- Search & Filter -->
+    <div class="flex flex-col md:flex-row gap-3 mb-8">
+      <input id="searchInput" type="text" placeholder="ابحث عن موضوع (مثلاً: زيوت، فسيخ، لانش بوكس)..."
+        class="flex-1 px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-600 bg-white text-sm" />
+      <select id="categoryFilter"
+        class="px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-600 bg-white text-sm font-semibold">
+        <option value="all">كل الفئات</option>
+        <option value="تغذية الأم والطفل">تغذية الأم والطفل</option>
+        <option value="الزيوت والدهون">الزيوت والدهون</option>
+        <option value="الميكروبيولوجيا والحفظ">الميكروبيولوجيا والحفظ</option>
+        <option value="الطهو والمواد المضافة">الطهو والمواد المضافة</option>
+        <option value="المنتجات والغش">المنتجات والغش</option>
+        <option value="البطاقة الغذائية">البطاقة الغذائية</option>
+      </select>
+    </div>
+
+    <!-- Topics Grid -->
+    <div id="topicsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Interactive Nutrition Facts Calculator -->
+  <section id="calculator" class="bg-white py-14 px-4 border-t border-b border-slate-200">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-8">
+        <span class="text-xs font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">أداة تفاعلية</span>
+        <h2 class="text-2xl md:text-3xl font-extrabold text-slate-800 mt-2 mb-2">حاسبة قراءة البطاقة الغذائية</h2>
+        <p class="text-slate-500 text-sm">أدخل القيم لكل <strong>100 جرام</strong> من العبوة لمعرفة تقييمها السريع (نظام إشارات المرور)</p>
+      </div>
+
+      <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          <div>
+            <label class="block text-sm font-bold text-slate-700 mb-1">السكر (جم / 100جم)</label>
+            <input id="sugarInput" type="number" step="0.1" min="0" placeholder="مثلاً: 12"
+              class="w-full px-3 py-2.5 rounded-lg border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold text-slate-700 mb-1">الدهون المشبعة (جم / 100جم)</label>
+            <input id="fatInput" type="number" step="0.1" min="0" placeholder="مثلاً: 4"
+              class="w-full px-3 py-2.5 rounded-lg border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold text-slate-700 mb-1">الملح (جم / 100جم)</label>
+            <input id="saltInput" type="number" step="0.01" min="0" placeholder="مثلاً: 0.8"
+              class="w-full px-3 py-2.5 rounded-lg border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600" />
+          </div>
+        </div>
+        <button id="calcBtn" class="w-full bg-teal-700 text-white font-bold py-3 rounded-xl hover:bg-teal-800 transition">
+          احسب التقييم الآن
+        </button>
+
+        <div id="calcResult" class="hidden mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 text-center"></div>
+        <p class="text-[11px] text-slate-400 mt-4 text-center">
+          * ملاحظة: التقييم استرشادي للأطعمة الصلبة بناءً على معايير إشارات المرور الغذائية العامة (لكل 100 جم).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data & Surveys Placeholder -->
+  <section id="data" class="max-w-5xl mx-auto px-4 py-14 text-center">
+    <h2 class="text-2xl font-extrabold text-slate-800 mb-2">مرصد البيانات والإحصاءات</h2>
+    <p class="text-slate-500 text-sm mb-6">هنا سيتم تضمين لوحة بيانات <strong>Looker Studio</strong> التفاعلية المربوطة بـ Google Forms.</p>
+    <div class="bg-white border-2 border-dashed border-slate-300 rounded-2xl p-10 text-slate-400 text-sm">
+      مكان كود التضمين (iframe) الخاص بلوحة Looker Studio
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="join" class="bg-slate-900 text-slate-300 py-10 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-right">
+      <div>
+        <div class="text-lg font-extrabold text-white mb-1">العلم في مطبخك</div>
+        <p class="text-xs text-slate-400">معلوماتنا مراجَعة علميًا ومستندة إلى مراجع دولية (WHO, FAO, EFSA, FDA).</p>
+      </div>
+      <div class="text-xs text-slate-500">
+        إخلاء مسؤولية: المحتوى توعوي عام ولا يغني عن استشارة الطبيب أو المختص في الحالات المرضية.
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
